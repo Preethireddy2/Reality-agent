@@ -1,0 +1,88 @@
+{
+  "Whitefield": {
+    "city": "Bangalore",
+    "it_parks": [
+      {"name": "ITPL (International Tech Park Bangalore)", "distance_km": 1.2},
+      {"name": "EPIP Zone", "distance_km": 2.5}
+    ],
+    "schools": [
+      {"name": "Vydehi School of Excellence", "rating": 4.5, "board": "CBSE", "distance_km": 1.0},
+      {"name": "Ryan International School", "rating": 4.2, "board": "ICSE", "distance_km": 1.8},
+      {"name": "Greenwood High", "rating": 4.6, "board": "IB/CBSE", "distance_km": 3.0}
+    ],
+    "hospitals": [{"name": "Vydehi Hospital", "distance_km": 1.1}],
+    "metro_connectivity": "Purple Line extension (under construction, ETA 2027)",
+    "avg_price_per_sqft_inr": 7200,
+    "safety_index": 8.1,
+    "greenery_index": 6.5,
+    "traffic_index": 7.8
+  },
+  "Electronic City": {
+    "city": "Bangalore",
+    "it_parks": [
+      {"name": "Electronic City Phase 1", "distance_km": 0.8},
+      {"name": "Electronic City Phase 2", "distance_km": 2.0}
+    ],
+    "schools": [
+      {"name": "Delhi Public School Electronic City", "rating": 4.4, "board": "CBSE", "distance_km": 1.5},
+      {"name": "Treamis World School", "rating": 4.3, "board": "IB", "distance_km": 2.8}
+    ],
+    "hospitals": [{"name": "Narayana Health City", "distance_km": 3.2}],
+    "metro_connectivity": "Yellow Line (under construction, ETA 2026)",
+    "avg_price_per_sqft_inr": 5800,
+    "safety_index": 7.6,
+    "greenery_index": 5.9,
+    "traffic_index": 8.5
+  },
+  "Sarjapur Road": {
+    "city": "Bangalore",
+    "it_parks": [
+      {"name": "RGA Tech Park", "distance_km": 3.0},
+      {"name": "Wipro Sarjapur Campus", "distance_km": 4.5}
+    ],
+    "schools": [
+      {"name": "Oakridge International School", "rating": 4.7, "board": "IB", "distance_km": 2.0},
+      {"name": "Indus International School", "rating": 4.5, "board": "IB", "distance_km": 5.5}
+    ],
+    "hospitals": [{"name": "Motherhood Hospital", "distance_km": 2.5}],
+    "metro_connectivity": "None currently planned",
+    "avg_price_per_sqft_inr": 6500,
+    "safety_index": 7.9,
+    "greenery_index": 7.2,
+    "traffic_index": 6.9
+  },
+  "Hebbal": {
+    "city": "Bangalore",
+    "it_parks": [
+      {"name": "Manyata Tech Park", "distance_km": 4.0},
+      {"name": "Kirloskar Business Park", "distance_km": 2.2}
+    ],
+    "schools": [
+      {"name": "National Public School Hebbal", "rating": 4.3, "board": "CBSE", "distance_km": 1.3},
+      {"name": "Vidyashilp Academy", "rating": 4.6, "board": "ICSE", "distance_km": 3.5}
+    ],
+    "hospitals": [{"name": "Baptist Hospital", "distance_km": 4.0}],
+    "metro_connectivity": "Green Line (operational)",
+    "avg_price_per_sqft_inr": 8900,
+    "safety_index": 8.3,
+    "greenery_index": 7.8,
+    "traffic_index": 7.0
+  },
+  "Marathahalli": {
+    "city": "Bangalore",
+    "it_parks": [
+      {"name": "Ecospace Business Park", "distance_km": 1.5},
+      {"name": "RMZ Ecoworld", "distance_km": 2.3}
+    ],
+    "schools": [
+      {"name": "Ekya School", "rating": 4.4, "board": "CBSE", "distance_km": 1.1},
+      {"name": "Deens Academy", "rating": 4.1, "board": "ICSE", "distance_km": 2.6}
+    ],
+    "hospitals": [{"name": "Sakra World Hospital", "distance_km": 2.0}],
+    "metro_connectivity": "Purple Line (operational nearby)",
+    "avg_price_per_sqft_inr": 8300,
+    "safety_index": 7.7,
+    "greenery_index": 5.5,
+    "traffic_index": 8.8
+  }
+}
